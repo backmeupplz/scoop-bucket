@@ -1,12 +1,12 @@
 {
-    "version": "0.1.16",
+    "version": "0.1.17",
     "description": "Plaintext, the password manager that encrypts your vaults on your own devices with post-quantum cryptography.",
     "homepage": "https://getplaintext.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://git.borodutch.com/backmeupplz/plaintext/releases/download/v0.1.16/plaintext-windows-0.1.16.zip",
-            "hash": "87a9cfcb6b45a9704cec17379777a0f67e7233647344975be8db2ff22b40ff7c"
+            "url": "https://git.borodutch.com/backmeupplz/plaintext/releases/download/v0.1.17/plaintext-windows-0.1.17.zip",
+            "hash": "fd94ed0a7b806f5b5108b80c713dbfcb6e40b8eac46abf7514063028124e23af"
         }
     },
     "extract_dir": "Plaintext",
