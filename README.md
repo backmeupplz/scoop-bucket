@@ -9,3 +9,10 @@ scoop install plaintext/plaintext           # the command line, `plaintext`
 ```
 
 Each release of [backmeupplz/plaintext](https://github.com/backmeupplz/plaintext) updates the manifests here from its `packaging/scoop`, so `scoop update` picks up new versions. Report problems at https://github.com/backmeupplz/plaintext/issues.
+
+It also has [Riftdoor](https://riftdoor.com), a private network for all your devices, which [its own README](https://github.com/backmeupplz/riftdoor#packages) explains:
+
+```powershell
+scoop bucket add riftdoor https://github.com/backmeupplz/scoop-bucket
+scoop install riftdoor/riftdoor
+```
