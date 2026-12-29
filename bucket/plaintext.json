@@ -1,12 +1,12 @@
 {
-    "version": "0.1.29",
+    "version": "0.1.30",
     "description": "Command line of Plaintext, the password manager that encrypts your vaults on your own devices with post-quantum cryptography.",
     "homepage": "https://getplaintext.org",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/backmeupplz/plaintext/releases/download/v0.1.29/plaintext-x86_64-pc-windows-gnu.zip",
-            "hash": "ee2b265ba1cd343b7bf565075927582f69fe9651ee17083d49cf2e309cc8e443"
+            "url": "https://github.com/backmeupplz/plaintext/releases/download/v0.1.30/plaintext-x86_64-pc-windows-gnu.zip",
+            "hash": "edd57824ce57badce26c1cab34cd0e995d1818c5f15d1638a94d26b4963e5613"
         }
     },
     "bin": "plaintext.exe",
