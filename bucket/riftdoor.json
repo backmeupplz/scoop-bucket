@@ -1,5 +1,5 @@
 {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "description": "Post-quantum private network for all your devices",
     "homepage": "https://riftdoor.com",
     "license": "MIT",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.1/riftdoor-x86_64-pc-windows-gnu.tar.gz",
-            "hash": "32cfe27f928bfd5576c81ec9dd2765bca79024d387b10fde92f12e10e45f4f1f"
+            "url": "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.2/riftdoor-x86_64-pc-windows-gnu.tar.gz",
+            "hash": "907a1fadeb8d83b46b4ac45e4d27d304b55b926a1f4683a309edda2ff964783e"
         },
         "arm64": {
-            "url": "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.1/riftdoor-aarch64-pc-windows-gnullvm.tar.gz",
-            "hash": "5401ae501c06af0806478fded9c361591aaf6d995b127df80a9d3c3d4fb151d5"
+            "url": "https://github.com/backmeupplz/riftdoor/releases/download/v0.3.2/riftdoor-aarch64-pc-windows-gnullvm.tar.gz",
+            "hash": "7c9a9d8df11cb3934c3b9032174f7a56c85a83e69c5d5464fadd27eee6137242"
         }
     },
     "bin": "riftdoor.exe"
